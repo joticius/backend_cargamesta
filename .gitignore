@@ -1,0 +1,29 @@
+# Dependencias
+vendor/
+composer.lock
+
+# Configuración
+.env
+.env.local
+.env.*.local
+
+# Caches y logs
+.cache/
+*.log
+logs/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporales
+tmp/
+temp/
